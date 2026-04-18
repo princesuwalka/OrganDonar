@@ -1,0 +1,7 @@
+{
+  "name": "LifeLink: Organ Donation Network",
+  "description": "A secure and efficient platform connecting organ donors with recipients, featuring real-time management and verification.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
